@@ -19,17 +19,17 @@ While other startups pivot every quarter, our core principles were committed to 
 
 ## 🔥 Featured Kingdom Apps & Sanctuary Motifs
 
-* **Kingdom Come Ministry Fire App (`KCME-02` / `KCME-07` — Arimathea & Tabernacle Scroll)**
+* (eFire App) - **Kingdom Come Ministry Fire App (`KCME-02` / `KCME-07` — Arimathea & Tabernacle Scroll)**
   * **Mission:** High-octane revival media streaming, live ministration broadcasts, communal fast schedules, and real-time collaborative scripture study (`CRDT`-synced annotations so nobody's margin note gets overwritten during a midnight revival).
   * **Holy DevOps:** Adaptive HLS/DASH video delivery with automated subtitle/tag indexing and doctrinal sign-off before global release.
   * **Uptime & Heat:** Runs hot without burning down the production cluster—zero unapproved heresy or laggy streams allowed.
 
-* **Throne of Grace App (`KCME-05` — Throne of Grace Altar)**
+* (ThroneOfGrace App) - **His Throne of Grace App (`KCME-05` — Throne of Grace Altar)**
   * **Mission:** Persistent 24/7 digital prayer altar, global prayer watch rotation across time zones, urgent petition routing, and a living archive of answered testimonies moving from active intercession to verified answer.
   * **Holy DevOps:** Graph-based petition routing, real-time watch alerts, optional anonymous prayer submissions, and human intercessor moderation.
   * **Uptime & Heat:** Always open—no maintenance windows when someone needs an urgent prayer watch.
 
-* **Cave of Adullam Motif (`CATTA` — Sanctuary & Crucible)**
+* (TheCave App) - **Cave of Adullam Motif (`CATTA` — Sanctuary & Crucible)**
   * **Mission:** Sanctuary refuge meets **Cosmic Quantum** clarity—turning distress, debt, and stagnation into disciplined stewardship, brotherhood, and real-world execution.
   * **Holy DevOps:** Context briefs and stagnation alerts for mentors with full human-in-the-loop override and progression across **Foundation**, **Discovery**, **Performance**, and **Legacy**.
   * **Uptime & Heat:** Safe refuge to forge leaders without rushing the crucible.
